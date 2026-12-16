@@ -101,7 +101,7 @@ export async function createInitialHelpMenu(client) {
             },
             {
                 name: '\u200B',
-                value: `-# ${botName} is [open source](https://youtu.be/1jCZX8s3bJE?si=NPOYx-vxVE1I5vJK)`,
+                value: `-# ${botName} is [Made by Eclpxi](https://www.youtube.com/@EclpxisProjectGames)`,
                 inline: false,
             },
         ],
@@ -119,7 +119,7 @@ export async function createInitialHelpMenu(client) {
 
     const supportButton = new ButtonBuilder()
         .setLabel("Support Server")
-        .setURL("https://discord.gg/QnWNz2dKCE")
+        .setURL("hhttps://discord.com/channels/1448068615860388044/1565260468379979848")
         .setStyle(ButtonStyle.Link);
 
     const selectRow = createSelectMenu(
