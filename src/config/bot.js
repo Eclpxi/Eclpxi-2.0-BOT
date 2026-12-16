@@ -24,7 +24,7 @@ export const botConfig = {
     activities: [
       {
         name: "Custom Status", // required by Discord API, not shown in the client
-        state: "Made by Eclpxi",     // this is what people actually see
+        state: "Made by Eclpxi (Brought to you by Eclpxi)",     // this is what people actually see
         type: 4,               // Custom
       },
     ],
@@ -141,7 +141,7 @@ export const botConfig = {
     },
     footer: {
       // Default footer text used in bot embeds.
-      text: "Eclpxi 2.0 BOT",
+      text: "Eclpxi 2.0 (Made by Eclpxi)",
       // Footer icon URL (null = no icon).
       icon: null,
     },
