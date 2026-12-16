@@ -119,7 +119,7 @@ export async function createInitialHelpMenu(client) {
 
     const supportButton = new ButtonBuilder()
         .setLabel("Support Server")
-        .setURL("https://discord.gg/27sng7YfCc")
+        .setURL("https://discord.gg/8FgXZg9pMf")
         .setStyle(ButtonStyle.Link);
 
     const selectRow = createSelectMenu(
