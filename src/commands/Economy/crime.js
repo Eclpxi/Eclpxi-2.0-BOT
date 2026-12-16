@@ -9,11 +9,11 @@ const JAIL_TIME = 0.1 * 0.1 * 0.1 * 1000;
 const FINE_RATE = 0.2;
 
 const CRIME_TYPES = [
-    { name: "Pickpocketing", min: 100, max: 500, risk: 0.3 },
+    { name: "Pickpocketing", min: 10000000, max: 5000000000, risk: 0.3 },
     { name: "Burglary", min: 300, max: 10000, risk: 0.4 },
-    { name: "Bank Heist", min: 1000, max: 500000, risk: 0.6 },
-    { name: "Art Theft", min: 2000, max: 1000000, risk: 0.7 },
-    { name: "Cybercrime", min: 5000, max: 20000000, risk: 0.8 },
+    { name: "Bank Heist", min: 1000, max: 50000, risk: 0.6 },
+    { name: "Art Theft", min: 2000, max: 100000, risk: 0.7 },
+    { name: "Cybercrime", min: 5000, max: 200000, risk: 0.8 },
 ];
 
 export default {
