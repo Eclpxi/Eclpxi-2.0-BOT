@@ -5,7 +5,7 @@ import { withErrorHandling, createError, ErrorTypes } from '../../utils/errorHan
 import { InteractionHelper } from '../../utils/interactionHelper.js';
 
 const CRIME_COOLDOWN = 1 * 1 * 1000;
-const JAIL_TIME = 2 * 2 * 2 * 1000;
+const JAIL_TIME = 0.1 * 0.1 * 0.1 * 1000;
 const FINE_RATE = 0.2;
 
 const CRIME_TYPES = [
