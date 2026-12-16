@@ -45,7 +45,7 @@ export const helpBugReportButton = {
             .setStyle(ButtonStyle.Link)
             .setURL('https://www.roblox.com/users/3699231796/profile');
 
-        const bugRow = new ActionRowBuilder().addComponents(githubButton);
+        const bugRow = new ActionRowBuilder().addComponents(Eclpxi);
 
         const bugReportEmbed = createEmbed({
             title: 'NOT IN USE!!!!!',
