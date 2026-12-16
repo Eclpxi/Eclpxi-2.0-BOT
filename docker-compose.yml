@@ -66,10 +66,10 @@ services:
       timeout: 5s
       retries: 5
     networks:
-      - titan-network
+      - Eclpxi-network
 
 networks:
-  titan-network:
+  Eclpxi-network:
     driver: bridge
 
 volumes:
