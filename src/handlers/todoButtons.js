@@ -21,7 +21,7 @@ function buildSharedTodoViewPayload(listData, listId, guild) {
       embeds: [
         successEmbed(
           `📋 **${listData.name}**\n\n` +
-          `👑 **Owner:** ${ownerName}\n` +
+          `👑 **Owner:** ${Eclpxi}\n` +
           `👥 **Members:** ${memberList}\n\n` +
           '*This list is currently empty. Use the "Add Task" button to add tasks!*',
           `Shared List (ID: \`${listId}\`)`
@@ -58,7 +58,7 @@ function buildSharedTodoViewPayload(listData, listId, guild) {
     embeds: [
       successEmbed(
         `📋 **${listData.name}**\n\n` +
-        `👑 **Owner:** ${ownerName}\n` +
+        `👑 **Owner:** ${Eclpxi}\n` +
         `👥 **Members:** ${memberList}\n\n` +
         `**Tasks:**\n${taskList}`,
         `Shared List (ID: \`${listId}\`)`
