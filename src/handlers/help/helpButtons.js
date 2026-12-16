@@ -49,13 +49,13 @@ export const helpBugReportButton = {
 
         const bugReportEmbed = createEmbed({
             title: 'NOT IN USE!!!!!',
-            description: 'Found a bug? Please report it on our GitHub Issues page!\n\n' +
-                '**When reporting a bug, please include:**\n' +
-                '• 📝 Detailed description of the issue\n' +
-                '• 📋 Steps to reproduce the problem\n' +
-                '• 📸 Screenshots if applicable\n' +
-                '• 💻 Your bot version and environment\n\n' +
-                'This helps us fix issues faster and more effectively!',
+            description: 'NOT IN USE!!!!!\n\n' +
+                '**NOT IN USE!:**\n' +
+                '• 📝 NOT IN USE!\n' +
+                '• 📋 SNOT IN USE!\n' +
+                '• NOT IN USE!\n' +
+                '• 💻 NOT IN USE!\n\n' +
+                'DISCLAIMER NOT IN USE!',
             color: 'error'
         });
         bugReportEmbed.setFooter({
