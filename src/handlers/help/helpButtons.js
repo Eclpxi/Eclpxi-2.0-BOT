@@ -6,7 +6,7 @@ import { logger } from '../../utils/logger.js';
 
 const BACK_BUTTON_ID = "help-back-to-main";
 const PAGINATION_PREFIX = "help-page";
-const BUG_REPORT_BUTTON_ID = "help-bug-report";
+const BUG_REPORT_BUTTON_ID = "NOT IN USE";
 
 export const helpBackButton = {
     name: BACK_BUTTON_ID,
@@ -41,14 +41,14 @@ export const helpBugReportButton = {
     name: BUG_REPORT_BUTTON_ID,
     async execute(interaction, client) {
         const githubButton = new ButtonBuilder()
-            .setLabel('🐛 Report Bug on GitHub')
+            .setLabel('🐛 Report BUG BY OPENING A SUPPORT TICKET IN A SUPPORT CHANNEL!')
             .setStyle(ButtonStyle.Link)
-            .setURL('https://github.com/codebymitch/TitanBot/issues');
+            .setURL('https://www.roblox.com/users/3699231796/profile');
 
         const bugRow = new ActionRowBuilder().addComponents(githubButton);
 
         const bugReportEmbed = createEmbed({
-            title: '🐛 Bug Report',
+            title: 'NOT IN USE!!!!!',
             description: 'Found a bug? Please report it on our GitHub Issues page!\n\n' +
                 '**When reporting a bug, please include:**\n' +
                 '• 📝 Detailed description of the issue\n' +
@@ -59,7 +59,7 @@ export const helpBugReportButton = {
             color: 'error'
         });
         bugReportEmbed.setFooter({
-            text: 'TitanBot Bug Reporting System',
+            text: 'Eclpxi 2.0 BOT',
             iconURL: client.user.displayAvatarURL()
         });
         bugReportEmbed.setTimestamp();
