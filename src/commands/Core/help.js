@@ -108,7 +108,7 @@ export async function createInitialHelpMenu(client) {
     });
 
     embed.setFooter({ 
-        text: "Made with ❤️" 
+        text: "Made with Self hatret and depression (BE GRATEFUL)" 
     });
     embed.setTimestamp();
 
@@ -119,7 +119,7 @@ export async function createInitialHelpMenu(client) {
 
     const supportButton = new ButtonBuilder()
         .setLabel("Support Server")
-        .setURL("https://discord.gg/4TMgHtYj")
+        .setURL("https://discord.gg/27sng7YfCc")
         .setStyle(ButtonStyle.Link);
 
     const selectRow = createSelectMenu(
