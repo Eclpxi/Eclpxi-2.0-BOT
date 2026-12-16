@@ -388,7 +388,7 @@ class TitanBot extends Client {
 }
 
 try {
-  const bot = new Eclpxi();
+  const bot = new TitanBot();
   
   const setupShutdown = () => {
     process.on('SIGTERM', () => bot.shutdown('SIGTERM'));
