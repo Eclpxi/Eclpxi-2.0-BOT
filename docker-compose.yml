@@ -1,7 +1,7 @@
 services:
   bot:
     build: .
-    container_name: titanbot
+    container_name: Eclpxi 2.0
     restart: unless-stopped
     env_file:
       - .env
