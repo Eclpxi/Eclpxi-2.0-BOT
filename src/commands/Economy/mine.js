@@ -11,9 +11,9 @@ const PICKAXE_MULTIPLIER = 1.2;
 const DIAMOND_PICKAXE_MULTIPLIER = 2.0;
 
 const MINE_LOCATIONS = [
-    "Eclpxis silver VODKA",
-    "Eclpxis Golden VODKA",
-    "Eclpxis Diamond VODKA",
+    "Eclpxis silver VODKA Factory!!!",
+    "Eclpxis Golden VODKA Factory!!!",
+    "Eclpxis Diamond VODKA Factory!!!",
     "volcanic obsidian vent",
     "deep-sea mineral trench",
 ];
