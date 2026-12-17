@@ -7,8 +7,8 @@ import { InteractionHelper } from '../../utils/interactionHelper.js';
 import { botConfig } from '../../config/bot.js';
 
 const WORK_COOLDOWN = botConfig.economy?.cooldowns?.work ?? 30 * 60 * 1000;
-const MIN_WORK_AMOUNT = botConfig.economy?.workMin ?? 10000000000;
-const MAX_WORK_AMOUNT = botConfig.economy?.workMax ?? 10000000000;
+const MIN_WORK_AMOUNT = botConfig.economy?.workMin ?? 10;
+const MAX_WORK_AMOUNT = botConfig.economy?.workMax ?? 1000;
 const LAPTOP_MULTIPLIER = 1.5;
 const WORK_JOBS = [
     "Software Developer",
