@@ -11,9 +11,9 @@ const PICKAXE_MULTIPLIER = 1.2;
 const DIAMOND_PICKAXE_MULTIPLIER = 2.0;
 
 const MINE_LOCATIONS = [
-    "abandoned gold mine",
-    "dark, damp cave",
-    "backyard rock quarry",
+    "Eclpxis silver VODKA",
+    "Eclpxis Golden VODKA",
+    "Eclpxis Diamond VODKA",
     "volcanic obsidian vent",
     "deep-sea mineral trench",
 ];
@@ -82,7 +82,7 @@ userData.lastMine = now;
                 `You explored a **${location}** and managed to find minerals worth **$${finalEarned.toLocaleString()}**!${multiplierMessage}`,
             )
                 .addFields({
-                    name: "New Cash Balance",
+                    name: "Balance:",
                     value: `$${userData.wallet.toLocaleString()}`,
                     inline: true,
                 })
