@@ -43,7 +43,7 @@ export default {
             embeds: [
                 successEmbed(
                     "Ticket Closed!",
-                    "This ticket has been closed successfully.",
+                    "🎟️This ticket has been closed.🎟️",
                 ),
             ],
         });
