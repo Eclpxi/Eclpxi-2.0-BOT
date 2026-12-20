@@ -14,8 +14,8 @@ const MINE_LOCATIONS = [
     "Eclpxis silver VODKA Factory!!!",
     "Eclpxis Golden VODKA Factory!!!",
     "Eclpxis Diamond VODKA Factory!!!",
-    "volcanic obsidian vent",
-    "deep-sea mineral trench",
+    "Eclpxis Vulcanic PREMIUM VODKA FACTORY",
+    "Eclpxis PREMIUM PREMIUM VODKA FACTORY",
 ];
 
 export default {
