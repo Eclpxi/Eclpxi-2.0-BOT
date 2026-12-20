@@ -33,7 +33,7 @@ export default {
             embeds: [
                 successEmbed(
                     "Ticket Claimed!",
-                    "You have successfully claimed this ticket.",
+                    "You have claimed, this ticket.",
                 ),
             ],
         });
