@@ -10,15 +10,15 @@ const BASE_MAX_REWARD = 900;
 const FISHING_ROD_MULTIPLIER = 1.5;
 
 const FISH_TYPES = [
-    { name: 'Bass', emoji: '🐟', rarity: 'common' },
-    { name: 'Salmon', emoji: '🐟', rarity: 'common' },
-    { name: 'Trout', emoji: '🐟', rarity: 'common' },
-    { name: 'Tuna', emoji: '🐠', rarity: 'uncommon' },
-    { name: 'Swordfish', emoji: '🐠', rarity: 'uncommon' },
-    { name: 'Octopus', emoji: '🐙', rarity: 'rare' },
-    { name: 'Lobster', emoji: '🦞', rarity: 'rare' },
-    { name: 'Shark', emoji: '🦈', rarity: 'epic' },
-    { name: 'Whale', emoji: '🐋', rarity: 'legendary' },
+    { name: 'Tire', emoji: '🛞', rarity: 'common' },
+    { name: 'Wood', emoji: '🪵', rarity: 'common' },
+    { name: 'Pen', emoji: '🖋️', rarity: 'common' },
+    { name: 'Shoe', emoji: '👞', rarity: 'uncommon' },
+    { name: 'Sneakers', emoji: '👟', rarity: 'uncommon' },
+    { name: 'Bananaaaaaaa', emoji: '🍌', rarity: 'rare' },
+    { name: 'BIGGER BANANAAA', emoji: '🍌', rarity: 'rare' },
+    { name: 'Shark head', emoji: '🦈', rarity: 'epic' },
+    { name: 'Whale with a watch inside', emoji: '🐋', rarity: 'legendary' },
 ];
 
 const CATCH_MESSAGES = [
@@ -32,7 +32,7 @@ const CATCH_MESSAGES = [
 export default {
     data: new SlashCommandBuilder()
         .setName('fish')
-        .setDescription('Go fishing to catch fish and earn money'),
+        .setDescription('Go fishing to catch Stuff and earn money'),
 
     execute: withErrorHandling(async (interaction, config, client) => {
         const deferred = await InteractionHelper.safeDefer(interaction);
