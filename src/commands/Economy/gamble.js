@@ -88,14 +88,14 @@ export default {
 
                 resultEmbed = successEmbed(
                     "🎉 You Won!",
-                    `You successfully gambled and turned your **$${betAmount.toLocaleString()}** bet into **$${amountWon.toLocaleString()}**!${cloverMessage}`,
+                    `(Gambling is never a solution for financial struggles)You successfully gambled and turned your **$${betAmount.toLocaleString()}** bet into **$${amountWon.toLocaleString()}**!${cloverMessage}`,
                 );
             } else {
 cashChange = -betAmount;
 
                 resultEmbed = warningEmbed(
                     "💔 You Lost...",
-                    `The dice rolled against you. You lost your **$${betAmount.toLocaleString()}** bet.`,
+                    `(Gambling is never a solution for financial struggles)The dice rolled against you. You lost your **$${betAmount.toLocaleString()}** bet.`,
                 );
             }
 
