@@ -48,7 +48,7 @@ export default {
             if (isJailed) {
                 const timeLeft = Math.ceil((userData.jailedUntil - now) / (1000 * 60));
                 throw createError(
-                    "User is in jail",
+                    "Community member is in jail",
                     ErrorTypes.RATE_LIMIT,
                     `You're in jail for ${timeLeft} more minutes!`,
                     { jailTimeRemaining: userData.jailedUntil - now }
@@ -72,9 +72,9 @@ export default {
 
             if (!crime) {
                 throw createError(
-                    "Invalid crime type",
+                    "Crime type is not working.",
                     ErrorTypes.VALIDATION,
-                    "Please select a valid crime type.",
+                    "Please, choose another crime type since this one is not working, Thank you.",
                     { crimeType }
                 );
             }
