@@ -25,7 +25,7 @@ export default {
       await InteractionHelper.safeEditReply(interaction, {
         embeds: [
           new EmbedBuilder()
-            .setColor('#f1c40f')
+            .setColor('#800080')
             .setDescription('The leveling system is currently disabled on this server.')
         ],
         flags: MessageFlags.Ephemeral
@@ -82,7 +82,7 @@ export default {
           value: `${progressBar} ${progress}%`
         }
       )
-      .setColor('#2ecc71')
+      .setColor('#800080')
       .setTimestamp();
 
     await InteractionHelper.safeEditReply(interaction, { embeds: [embed] });
