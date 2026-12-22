@@ -5,8 +5,8 @@ import { withErrorHandling, createError, ErrorTypes } from '../../utils/errorHan
 import { InteractionHelper } from '../../utils/interactionHelper.js';
 
 const FISH_COOLDOWN = 45 * 60 * 1000; 
-const BASE_MIN_REWARD = 300000000000;
-const BASE_MAX_REWARD = 90000000000;
+const BASE_MIN_REWARD = 300;
+const BASE_MAX_REWARD = 9000;
 const FISHING_ROD_MULTIPLIER = 1.5;
 
 const FISH_TYPES = [
@@ -101,11 +101,11 @@ export default {
             await setEconomyData(client, guildId, userId, userData);
 
             const rarityColors = {
-                common: '#95A5A6',
-                uncommon: '#2ECC71',
-                rare: '#3498DB',
-                epic: '#9B59B6',
-                legendary: '#F1C40F'
+                common: '#800080',
+                uncommon: '#800080',
+                rare: '#800080',
+                epic: '#800080',
+                legendary: '#800080'
             };
 
             const embed = createEmbed({
