@@ -15,7 +15,7 @@ const PREMIUM_BONUS_PERCENTAGE = 0.1;
 export default {
     data: new SlashCommandBuilder()
         .setName('daily')
-        .setDescription('Claim your daily cash reward'),
+        .setDescription('Claim your daily MONEYYYYY!'),
 
     execute: withErrorHandling(async (interaction, config, client) => {
         const deferred = await InteractionHelper.safeDefer(interaction);
@@ -31,9 +31,9 @@ export default {
             
             if (!userData) {
                 throw createError(
-                    "Failed to load economy data for daily",
+                    "Failed to Load DATA",
                     ErrorTypes.DATABASE,
-                    "Failed to load your economy data. Please try again later.",
+                    "Failed to load your data. Please try again later.",
                     { userId, guildId }
                 );
             }
@@ -89,7 +89,7 @@ export default {
                 `You have claimed your daily **$${earned.toLocaleString()}**!${bonusMessage}`
             )
                 .addFields({
-                    name: "New Cash Balance",
+                    name: "New Cash Balance:",
                     value: `$${userData.wallet.toLocaleString()}`,
                     inline: true,
                 })
