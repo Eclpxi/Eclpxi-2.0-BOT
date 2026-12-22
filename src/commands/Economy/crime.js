@@ -9,10 +9,10 @@ const JAIL_TIME = 0 * 0 * 0 * 1000;
 const FINE_RATE = 0.2;
 
 const CRIME_TYPES = [
-    { name: "Pickpocketing", min: 100, max: 500, risk: 0.3 },
+    { name: "Gas station", min: 100, max: 500, risk: 0.3 },
     { name: "Burglary", min: 300, max: 10000, risk: 0.4 },
     { name: "Bank Heist", min: 1000, max: 50000, risk: 0.6 },
-    { name: "Art Theft", min: 2000, max: 100000, risk: 0.7 },
+    { name: "Art Gallery", min: 2000, max: 100000, risk: 0.7 },
     { name: "Cybercrime", min: 5000, max: 200000, risk: 0.8 },
 ];
 
@@ -26,10 +26,10 @@ export default {
                 .setDescription('Type of crime to commit')
                 .setRequired(true)
                 .addChoices(
-                    { name: 'Pickpocketing', value: 'pickpocketing' },
+                    { name: 'Gas station', value: 'Gas station' },
                     { name: 'Burglary', value: 'burglary' },
                     { name: 'Bank Heist', value: 'bank-heist' },
-                    { name: 'Art Theft', value: 'art-theft' },
+                    { name: 'Art Gallery', value: 'art-Gallery' },
                     { name: 'Cybercrime', value: 'cybercrime' },
                 )
         ),
@@ -109,7 +109,7 @@ export default {
                 
                 const embed = warningEmbed(
                     "🚔 Crime Failed!",
-                    `You were caught while attempting ${crime.name} and have been sent to jail! ` +
+                    `You were caught while attempting ${crime.name} and have been sent to death benalty! ` +
                     `You were fined ${fine.toLocaleString()} coins and will be in jail for 2 hours.`
                 );
                 
