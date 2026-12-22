@@ -77,7 +77,7 @@ export default {
 
             if (victimData.wallet < 500) {
                 throw createError(
-                    "Victim too poor",
+                    "Community member too poor",
                     ErrorTypes.VALIDATION,
                     `${victimUser.username} is too poor. They need at least $500 cash to be worth robbing.`,
                     { victimWallet: victimData.wallet, required: 500 }
@@ -142,7 +142,7 @@ export default {
                         inline: true,
                     },
                     {
-                        name: `Victim's New Cash (${victimUser.username})`,
+                        name: `Member's New Cash (${victimUser.username})`,
                         value: `$${victimData.wallet.toLocaleString()}`,
                         inline: true,
                     },
