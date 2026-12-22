@@ -42,18 +42,18 @@ export default {
 
             if (receiver.bot) {
                 throw createError(
-                    "Cannot pay bot",
+                    "You cant pay Eclpxi 2.0",
                     ErrorTypes.VALIDATION,
-                    "You cannot pay a bot.",
+                    "You cant pay Eclxpi 2.0.",
                     { receiverId: receiver.id, isBot: true }
                 );
             }
             
             if (receiver.id === senderId) {
                 throw createError(
-                    "Cannot pay self",
+                    "Fam lock in you cant pay yourself...",
                     ErrorTypes.VALIDATION,
-                    "You cannot pay yourself.",
+                    "Fam lock in you cant pay yourself...",
                     { senderId, receiverId: receiver.id }
                 );
             }
