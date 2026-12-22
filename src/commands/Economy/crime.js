@@ -9,7 +9,7 @@ const JAIL_TIME = 0 * 0 * 0 * 1000;
 const FINE_RATE = 0.2;
 
 const CRIME_TYPES = [
-    { name: "Gas station", min: 100, max: 500, risk: 0.3 },
+    { name: "Pick pocket", min: 100, max: 500, risk: 0.3 },
     { name: "Burglary", min: 300, max: 10000, risk: 0.4 },
     { name: "Bank Heist", min: 1000, max: 50000, risk: 0.6 },
     { name: "Art Gallery", min: 2000, max: 100000, risk: 0.7 },
@@ -26,7 +26,7 @@ export default {
                 .setDescription('Type of crime to commit')
                 .setRequired(true)
                 .addChoices(
-                    { name: 'Gas station', value: 'Gas stationing' },
+                    { name: 'pick pocket', value: 'Pick pocketing' },
                     { name: 'Burglary', value: 'burglary' },
                     { name: 'Bank Heist', value: 'bank-heist' },
                     { name: 'Art Gallery', value: 'art-Gallery' },
