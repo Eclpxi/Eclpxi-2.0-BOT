@@ -13,7 +13,7 @@ const FINE_PERCENTAGE = 0.1;
 export default {
     data: new SlashCommandBuilder()
         .setName('rob')
-        .setDescription('Attempt to rob another user (very risky)')
+        .setDescription('Attempt to rob another community member (very risky)')
         .addUserOption(option =>
             option
                 .setName('user')
@@ -32,18 +32,18 @@ export default {
 
             if (robberId === victimUser.id) {
                 throw createError(
-                    "Cannot rob self",
+                    "Lock in you cant rob yourself stupido!",
                     ErrorTypes.VALIDATION,
-                    "You cannot rob yourself.",
+                    "Lock in you cant rob yourself!!!.",
                     { robberId, victimId: victimUser.id }
                 );
             }
             
             if (victimUser.bot) {
                 throw createError(
-                    "Cannot rob bot",
+                    "You can not rob Eclpxi 2.0",
                     ErrorTypes.VALIDATION,
-                    "You cannot rob a bot.",
+                    "You can not rob Eclpxi 2.0",
                     { victimId: victimUser.id, isBot: true }
                 );
             }
