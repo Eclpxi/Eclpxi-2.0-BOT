@@ -30,9 +30,9 @@ export default {
 
         if (targetUser.bot) {
             throw createError(
-                "Bot user queried for balance",
+                "Eclpxi 2.0 Has no balance",
                 ErrorTypes.VALIDATION,
-                "Bots don't have an economy balance."
+                "Eclpxi 2.0 has no open bank account."
             );
         }
 
