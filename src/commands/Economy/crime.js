@@ -26,7 +26,7 @@ export default {
                 .setDescription('Type of crime to commit')
                 .setRequired(true)
                 .addChoices(
-                    { name: 'Gas station', value: 'Gas station' },
+                    { name: 'Gas station', value: 'Gas stationing' },
                     { name: 'Burglary', value: 'burglary' },
                     { name: 'Bank Heist', value: 'bank-heist' },
                     { name: 'Art Gallery', value: 'art-Gallery' },
@@ -108,7 +108,7 @@ export default {
                 await setEconomyData(client, guildId, userId, userData);
                 
                 const embed = warningEmbed(
-                    "🚔 Crime Failed!",
+                    "🚔 You were busted by cops Better luck next time!!!",
                     `You were caught while attempting ${crime.name} and have been sent to death benalty! ` +
                     `You were fined ${fine.toLocaleString()} coins and will be in jail for 2 hours.`
                 );
