@@ -72,7 +72,7 @@ function createCategoryToggleButtons(enabledEvents = {}, loggingEnabled = false)
       ? true
       : categoryEvents.every((t) => enabledEvents[t] !== false);
     const isEnabled = loggingEnabled && !wildcardDisabled && allEnabled;
-    const emoji = DASHBOARD_CATEGORY_EMOJIS[category] || '📌';
+    const emoji = DASHBOARD_CATEGORY_EMOJIS[category] || '©️';
     const label = DASHBOARD_CATEGORY_LABELS[category] || category;
 
     return new ButtonBuilder()
@@ -98,39 +98,39 @@ export function createLoggingMainMenuSelect() {
           .setLabel('Set Audit Log Channel')
           .setDescription('Moderation, messages, members, roles, etc.')
           .setValue('set:audit')
-          .setEmoji('🧾'),
+          .setEmoji('©️'),
         new StringSelectMenuOptionBuilder()
           .setLabel('Set Applications Channel')
           .setDescription('New applications and review updates')
           .setValue('set:applications')
-          .setEmoji('📝'),
+          .setEmoji('©️'),
         new StringSelectMenuOptionBuilder()
           .setLabel('Set Reports Channel')
           .setDescription('User reports filed via /report')
           .setValue('set:reports')
-          .setEmoji('🚨'),
+          .setEmoji('©️'),
         new StringSelectMenuOptionBuilder()
           .setLabel('Clear Audit Channel')
           .setValue('clear:audit')
-          .setEmoji('🗑️'),
+          .setEmoji('©️'),
         new StringSelectMenuOptionBuilder()
           .setLabel('Clear Applications Channel')
           .setValue('clear:applications')
-          .setEmoji('🗑️'),
+          .setEmoji('©️'),
         new StringSelectMenuOptionBuilder()
           .setLabel('Clear Reports Channel')
           .setValue('clear:reports')
-          .setEmoji('🗑️'),
+          .setEmoji('©️'),
         new StringSelectMenuOptionBuilder()
           .setLabel('Event Categories')
           .setDescription('Toggle which log types are sent')
           .setValue('view:categories')
-          .setEmoji('📋'),
+          .setEmoji('©️'),
         new StringSelectMenuOptionBuilder()
           .setLabel('Manage Ignore Filters')
           .setDescription('Skip logs from specific users or channels')
           .setValue('view:filters')
-          .setEmoji('🔇'),
+          .setEmoji('©️'),
       ),
   );
 }
