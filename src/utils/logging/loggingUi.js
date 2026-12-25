@@ -32,16 +32,16 @@ export const DASHBOARD_CATEGORIES = [
 ];
 
 const DASHBOARD_CATEGORY_EMOJIS = {
-  moderation: '🔨',
-  message: '✉️',
-  role: '🏷️',
-  member: '👥',
-  leveling: '📈',
-  reactionrole: '🎭',
-  giveaway: '🎁',
-  counter: '📊',
-  application: '📝',
-  report: '🚨',
+  moderation: '©️',
+  message: '©️',
+  role: '©️',
+  member: '©️',
+  leveling: '©️',
+  reactionrole: '©️',
+  giveaway: '©️',
+  counter: '©️',
+  application: '©️',
+  report: '©️',
 };
 
 export const DASHBOARD_CATEGORY_LABELS = {
