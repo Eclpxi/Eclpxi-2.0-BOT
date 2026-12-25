@@ -116,7 +116,7 @@ export default {
         const row = createGiveawayButtons(false);
 
         const giveawayMessage = await targetChannel.send({
-            content: "🎉 **NEW GIVEAWAY** 🎉",
+            content: "🎉 **NEW GIVEAWAY PARTICIPATE** 🎉",
             embeds: [embed],
             components: [row],
         });
@@ -148,12 +148,12 @@ export default {
                             inline: true
                         },
                         {
-                            name: 'Winners',
+                            name: 'Winners/Winner',
                             value: winnerCount.toString(),
                             inline: true
                         },
                         {
-                            name: 'Duration',
+                            name: 'Time',
                             value: durationString,
                             inline: true
                         },
@@ -174,7 +174,7 @@ export default {
         await InteractionHelper.safeReply(interaction, {
             embeds: [
                 successEmbed(
-                    `Giveaway Started! 🎉`,
+                    `Giveaway Started! GOOD LUCK EVERYONE!!! 🎉`,
                     `A new giveaway for **${prizeName}** has been started in ${targetChannel} and will end in **${durationString}**.`,
                 ),
             ],
