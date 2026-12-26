@@ -119,7 +119,7 @@ export async function createInitialHelpMenu(client) {
 
     const supportButton = new ButtonBuilder()
         .setLabel("Eclpxi 2.0 Support")
-        .setURL("https://discord.gg/8FgXZg9pMf")
+        .setURL("https://discord.gg/jMsAFTqub7")
         .setStyle(ButtonStyle.Link);
 
     const selectRow = createSelectMenu(
