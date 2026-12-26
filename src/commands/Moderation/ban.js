@@ -26,25 +26,25 @@ export default {
 
         if (!user) {
             throw new TitanBotError(
-                'Missing target user',
+                'Missing user',
                 ErrorTypes.USER_INPUT,
-                'You must specify a user to ban.',
+                'You need to specify a user to ban.',
                 { subtype: 'invalid_user' },
             );
         }
 
         if (user.id === interaction.user.id) {
             throw new TitanBotError(
-                'Cannot ban self',
+                'Cant ban self',
                 ErrorTypes.VALIDATION,
-                'You cannot ban yourself.',
+                'You cant ban yourself.',
             );
         }
         if (user.id === client.user.id) {
             throw new TitanBotError(
-                'Cannot ban bot',
+                'Can not ban Eclpxi 2.0',
                 ErrorTypes.VALIDATION,
-                'You cannot ban the bot.',
+                'You can not ban Eclpxi 2.0.',
             );
         }
 
