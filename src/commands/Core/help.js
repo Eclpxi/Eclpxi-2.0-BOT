@@ -61,7 +61,7 @@ export async function createInitialHelpMenu(client) {
     const options = [
         {
             label: "©️ All Commands",
-            description: "Browse every available command in a single list",
+            description: "Browse every available command in one list",
             value: ALL_COMMANDS_ID,
         },
         ...categoryDirs.map((category) => {
@@ -86,15 +86,15 @@ export async function createInitialHelpMenu(client) {
                 name: '🚀 Getting Started',
                 value: [
                     '**1. Launch setup** — Run `/configwizard` to configure prefix, mod role, and logs.',
-                    '**2. Enable systems** — Use `/commands dashboard` to turn categories on or off.',                    '**3. Browse commands** — Use the menu below to view categories and commands.',
+                    '**2. Enable systems** — Use `/commands dashboard` to turn categories on or off.',                    '**3. Browse commands** — Use the menu below to see all categories and commands.',
                 ].join('\n'),
                 inline: false,
             },
             {
                 name: 'ℹ️ How It Works',
                 value: [
-                    '• Dashboard commands manage each feature visually',
-                    '• Settings are saved per server',
+                    '• ECLPXI 2.0 IS MADE WITH SELF HATRET BY Eclpxi',
+                    '• Settings are saved per server no hassle of manually doing it',
                     '• Slash commands and prefixes both work once enabled',
                 ].join('\n'),
                 inline: false,
