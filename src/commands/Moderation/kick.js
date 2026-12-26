@@ -27,26 +27,26 @@ export default {
 
         if (!targetUser) {
             throw new TitanBotError(
-                'Missing target user',
+                'Missing user',
                 ErrorTypes.USER_INPUT,
-                'You must specify a user to kick.',
+                'You need to specify a user to kick.',
                 { subtype: 'invalid_user' },
             );
         }
 
         if (targetUser.id === interaction.user.id) {
             throw new TitanBotError(
-                "Cannot kick self",
+                "Cant kick self",
                 ErrorTypes.VALIDATION,
-                "You cannot kick yourself.",
+                "You cant kick yourself.",
             );
         }
 
         if (targetUser.id === client.user.id) {
             throw new TitanBotError(
-                "Cannot kick bot",
+                "Cant kick Eclpxi 2.0",
                 ErrorTypes.VALIDATION,
-                "You cannot kick the bot.",
+                "You cant kick Eclpxi 2.0.",
             );
         }
 
