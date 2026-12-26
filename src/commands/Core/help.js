@@ -77,7 +77,7 @@ export async function createInitialHelpMenu(client) {
 
     const botName = client?.user?.username || "Bot";
     const embed = createEmbed({
-        title: `©️ ${botName} Help`,
+        title: `©️ ${botName} Help dashboard`,
         description: 'Set up your server, pick what to enable, then browse commands below.',
         color: 'primary',
         thumbnail: client.user?.displayAvatarURL?.({ size: 1024 }),
@@ -91,11 +91,11 @@ export async function createInitialHelpMenu(client) {
                 inline: false,
             },
             {
-                name: 'ℹ️ How It Works',
+                name: 'ℹ️ How It was made',
                 value: [
                     '• ECLPXI 2.0 IS MADE WITH SELF HATRET BY Eclpxi',
-                    '• Settings are saved per server no hassle of manually doing it',
-                    '• Slash commands and prefixes both work once enabled',
+                    '• ECLPXI 2.0 IS MADE WITH SLEEPLESS NIGHTS',
+                    '• Commands work with / and !',
                 ].join('\n'),
                 inline: false,
             },
