@@ -57,25 +57,25 @@ export default {
 
         if (!targetUser) {
             throw new TitanBotError(
-                'Missing target user',
+                'Missing user',
                 ErrorTypes.USER_INPUT,
-                'You must specify a user to timeout.',
+                'You need to specify a user to timeout.',
                 { subtype: 'invalid_user' },
             );
         }
 
         if (targetUser.id === interaction.user.id) {
             throw new TitanBotError(
-                "Cannot timeout self",
+                "Cant timeout self",
                 ErrorTypes.VALIDATION,
-                "You cannot timeout yourself.",
+                "You cant timeout yourself.",
             );
         }
         if (targetUser.id === client.user.id) {
             throw new TitanBotError(
-                "Cannot timeout bot",
+                "Cant timeout Eclpxi 2.0",
                 ErrorTypes.VALIDATION,
-                "You cannot timeout the bot.",
+                "You cant timeout Eclpxi 2.0.",
             );
         }
         if (!member) {
