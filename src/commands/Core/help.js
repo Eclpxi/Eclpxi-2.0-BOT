@@ -101,7 +101,7 @@ export async function createInitialHelpMenu(client) {
             },
             {
                 name: '\u200B',
-                value: `-# ${botName} is [Made by Eclpxi](https://www.youtube.com/@EclpxisProjectGames)`,
+                value: `-# ${botName} is [Made by Eclpxi](https://discord-bot-website-mmr9.bolt.host/)`,
                 inline: false,
             },
         ],
@@ -118,7 +118,7 @@ export async function createInitialHelpMenu(client) {
         .setStyle(ButtonStyle.Danger);
 
     const supportButton = new ButtonBuilder()
-        .setLabel("Support Server")
+        .setLabel("Eclpxi 2.0 Support")
         .setURL("https://discord.gg/8FgXZg9pMf")
         .setStyle(ButtonStyle.Link);
 
